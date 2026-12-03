@@ -3,6 +3,12 @@
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kha.%20Mo.%20Syeed%20Asif&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20Data%20Scientist%20%7C%20ML%20Engineer&descSize=16&descAlignY=52&descAlign=50" width="100%"/>
 
+## 👋 Syed Asif (Syeed Asif) | Software Developer
+
+I'm **Syed Asif**, also known as **Syeed Asif** — a software developer interested in building practical software and AI-powered applications. My work and learning focus on **Python, software development, AI/ML, data science, multimodal AI, Retrieval-Augmented Generation (RAG), computer vision, deep learning, backend development, and full-stack web applications**.
+
+Explore my projects, experiments, and open-source work here on GitHub, or connect with me through my [portfolio](https://portfolio.syeed-asif.workers.dev/), [LinkedIn](https://linkedin.com/in/kha-mo-syeed-asif), or [email](mailto:kmsyeedasif@gmail.com).
+
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=600&height=80&lines=Building+Multimodal+AI+%26+RAG+Systems+%F0%9F%A7%A0;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%94%AC;Turning+Ideas+Into+Real-World+Projects+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
@@ -30,7 +36,10 @@
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> About Me
 
 ```yaml
-name: Kha. Mo. Syeed Asif
+name: Syed Asif (Syeed Asif)
+also_known_as: Kha. Mo. Syeed Asif
+role: Software Developer
+github: Syeed7682
 location: Dhaka, Bangladesh 🇧🇩
 education: Computer Science & Engineering @ East West University (EWU)
 
