@@ -3,7 +3,7 @@
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kha.%20Mo.%20Syeed%20Asif&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20Data%20Scientist%20%7C%20ML%20Engineer&descSize=16&descAlignY=52&descAlign=50" width="100%"/>
 
-## 👋 Syed Asif (Syeed Asif) | Software Developer
+## 👋 Syeed Asif (Syeed Asif) | Software Developer
 
 I'm **Syed Asif**, also known as **Syeed Asif** — a software developer interested in building practical software and AI-powered applications. My work and learning focus on **Python, software development, AI/ML, data science, multimodal AI, Retrieval-Augmented Generation (RAG), computer vision, deep learning, backend development, and full-stack web applications**.
 
